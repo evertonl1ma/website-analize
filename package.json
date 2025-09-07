@@ -1,0 +1,32 @@
+{
+  "name": "website-analyzer",
+  "version": "1.0.0",
+  "description": "Sistema de análise de sites usando inteligência artificial com múltiplos agentes especializados",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "website-analysis",
+    "content-moderation",
+    "web-scraping",
+    "openai"
+  ],
+  "author": "Desenvolvedor",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "openai": "^5.19.1",
+    "puppeteer": "^24.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
